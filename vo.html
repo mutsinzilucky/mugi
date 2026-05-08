@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head></head>
+</head>
+<body>
+        <script>
+              let num = prompt("enter age");
+            if (num === null || num.trim() === "") {
+    document.write("Please enter this field");
+} else {
+              let age=Number(num);
+            if (age >=20) {
+                document.write("able to vote");
+            } else {
+                   let remaining = 20 - age;
+                document.write("not able to vote") 
+                    "Not able to vote. You need " + remaining + " more years to vote.";
+            }
+        }
+</script>
+</body>
+</html>
